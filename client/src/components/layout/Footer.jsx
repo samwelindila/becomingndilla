@@ -14,7 +14,7 @@ import { profile } from "../../data/content";
 const INSTAGRAM_USERNAME = "becomingndilla";
 const INSTAGRAM_URL = `https://instagram.com/${INSTAGRAM_USERNAME}`;
 
-const WHATSAPP_LOCAL = "0613374380"; // local format, converted below
+const WHATSAPP_LOCAL = "0770374380"; // local format, converted below
 const PHONE_LOCAL = WHATSAPP_LOCAL; // same number for calls
 
 const digits = (n) => n.replace(/[^\d]/g, "");
